@@ -3,7 +3,7 @@
  * Isi GAS_WEB_APP_URL dengan URL deployment Web App Google Apps Script.
  * Akses admin diverifikasi di backend berdasarkan akun Google yang diizinkan.
  */
-const GAS_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbwtsOANbj7-C6PXhybNXOjQ13-cDDxH_mfAFxwsPb2BZFjK_J0uU6UGE7b88GNRQHcB2w/exec";
+const GAS_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbwWpFxbILZiBLMAdz77nw6IvXjv2mSwxL5tQpbzkxflPBoIkAECmfUCl8h8uRxIhdLf/exec";
 
 const form = document.getElementById("itemForm");
 const qtyInput = document.getElementById("quantity");
