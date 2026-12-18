@@ -42,7 +42,12 @@ responseFrame.addEventListener("load", () => {
 // Respons Apps Script dikirim kembali melalui postMessage dari iframe.
 // Pengecekan source memastikan pesan berasal dari iframe pengiriman kita.
 window.addEventListener("message", event => {
-  if (event.source !== responseFrame.contentWindow) return;
+  const trustedOrigin =
+    event.origin === "https://script.google.com" ||
+    event.origin.endsWith(".googleusercontent.com");
+
+  if (!trustedOrigin) return;
+  if (!pending) return;
   if (!event.data || event.data.type !== "KDKMP_SAVE_RESULT") return;
 
   clearTimeout(responseTimer);
