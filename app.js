@@ -1,4 +1,10 @@
 // Konfigurasi aplikasi KDKMP Gununghalu
+window.addEventListener("message", function(event) {
+  console.log("KDKMP MESSAGE DITERIMA:", {
+    origin: event.origin,
+    data: event.data
+  });
+});
 const GAS_WEB_APP_URL="https://script.google.com/macros/s/AKfycbwWpFxbILZiBLMAdz77nw6IvXjv2mSwxL5tQpbzkxflPBoIkAECmfUCl8h8uRxIhdLf/exec";
 const GOOGLE_CLIENT_ID="451214600600-p9i5p7ko5sc8k66tg1niqm0b256p5341.apps.googleusercontent.com";
 const $=id=>document.getElementById(id);
