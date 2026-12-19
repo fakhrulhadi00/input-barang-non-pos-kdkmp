@@ -15,7 +15,6 @@ function send(action,fields={}) {
   responseTimer=setTimeout(()=>{pending=false;message("authMessage","Server belum memberikan respons. Coba muat ulang dan login kembali.","error");},25000);
 }
 window.addEventListener("message",event=>{
-  if(event.source!==$("gasResponse").contentWindow) return;
   if(!event.data||event.data.type!=="KDKMP_API_RESULT") return;
   clearTimeout(responseTimer); pending=false;
   const r=event.data.result||{};
